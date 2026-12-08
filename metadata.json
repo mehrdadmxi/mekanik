@@ -1,0 +1,10 @@
+{
+  "name": "AutoMechanic AI - هوش مصنوعی مکانیک",
+  "description": "An advanced AI-powered car mechanic assistant using Gemini 2.5 and 3 Pro models for diagnosis, image analysis, and real-time voice consultation.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
